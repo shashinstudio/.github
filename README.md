@@ -13,13 +13,13 @@
 ### Core Engineering & Licensable IP
 
 * **Houdini 21 Rust Automation Bridge (`houdini-bridge-mcp`)** — Memory-safe Rust MCP gateway exposing **1,467 typed, schema-validated operations** across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, and KineFX. Built with zero arbitrary code execution (`eval()`/`exec()`), `realpath` confinement, a bounded safe-VEX validator, USGS 3DEP / Copernicus DEM terrain tools, and restored AMD Radeon ProRender (`hdRpr`) support for Houdini 21 / USD 25.  
-  → [Technical & Licensing Brief](https://shashin.studio) · [Repository](https://github.com/eviscerations/houdini-bridge-mcp)
+  → [Technical & Licensing Brief](https://shashin.studio/houdini-bridge/) · [Repository](https://github.com/eviscerations/houdini-bridge-mcp)
 
 * **TouchDesigner Real-Time Bridge (`touchdesigner-bridge-mcp`)** — Deterministic, schema-enforced Rust MCP gateway for real-time interactive installations, show control, and projection-mapping pipelines without exposing raw script execution surfaces.  
-  → [Technical & Licensing Brief](https://shashin.studio) · [Repository](https://github.com/eviscerations/touchdesigner-bridge-mcp)
+  → [Technical & Licensing Brief](https://shashin.studio/touchdesigner-bridge/) · [Repository](https://github.com/eviscerations/touchdesigner-bridge-mcp)
 
 * **Whisper Windows Vulkan MCP (`whisper-windows-mcp`)** — Hardware-agnostic local audio and video transcription server built on `whisper.cpp` with Vulkan GPU acceleration across AMD, NVIDIA, and Intel GPUs, persistent VRAM model hosting, and strict local privacy controls.  
-  → [Documentation](https://github.io) · [Repository](https://github.com/eviscerations/whisper-windows-mcp)
+  → [Documentation](https://eviscerations.github.io) · [Repository](https://github.com/eviscerations/whisper-windows-mcp)
 
 * **Ice Age Floods Documentary Production** — Primary geospatial research, high-resolution KML/DEM terrain reconstructions, and scientific visualization covering the Pleistocene Missoula Floods across the Pacific Northwest.
 
