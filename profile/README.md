@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://shashin.studio" alt="写真スタジオ — Shashin Studio LLC" width="320" />
+  <img src="https://shashin.studio/assets/logo.png" alt="写真スタジオ — Shashin Studio LLC" width="320" />
 </p>
 
 <h1 align="center">Shashin Studio LLC</h1>
